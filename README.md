@@ -1,7 +1,9 @@
 # 🧵 Bruniherigue: caderno de pedidos
 
 App de celular para organizar os pedidos de um ateliê de costura.
-Criei para a minha mãe, do ateliê **Bruniherigue Artesanatos**.
+Feito para o ateliê da minha mãe, **Bruniherigue Artesanatos**.
+
+Eu levantei o que ela precisava, testei e coloquei em uso. O código foi escrito pelo Claude Code.
 
 <p>
   <img src="imagens/pedidos.png" alt="Lista de pedidos em retalhos coloridos" width="280">
@@ -38,4 +40,3 @@ Cópias de segurança têm dados de clientes e **não devem** ser enviadas para 
 Feito com HTML, CSS e JavaScript, sem bibliotecas.
 
 A logo pertence ao ateliê e não pode ser reutilizada. A fonte é a Nunito, com licença em `nunito-licenca.txt`.
-Desenvolvido com apoio do Claude Code.
